@@ -10,4 +10,3 @@ class FirstCodeInJava {
         System.out.println(result);
     }
 }
- 
